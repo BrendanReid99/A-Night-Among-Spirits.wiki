@@ -1,4 +1,4 @@
-[Home]((https://github.com/BrendanReid99/The-Farm/wiki/Home)
+[Home](https://github.com/BrendanReid99/The-Farm/wiki)
 
 [Narrative & Chapters](https://github.com/BrendanReid99/The-Farm/wiki/Narrative-&-Chapters)
 
