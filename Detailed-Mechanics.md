@@ -1,0 +1,1 @@
+# Details of game mechanics
