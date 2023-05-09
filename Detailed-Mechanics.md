@@ -1,1 +1,1 @@
-# Details of game mechanics
+# Details of Game Mechanics
