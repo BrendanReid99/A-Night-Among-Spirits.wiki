@@ -1,3 +1,5 @@
+[Home]((https://github.com/BrendanReid99/The-Farm/wiki/Home)
+
 [Narrative & Chapters](https://github.com/BrendanReid99/The-Farm/wiki/Narrative-&-Chapters)
 
 [Detailed Mechanics](https://github.com/BrendanReid99/The-Farm/wiki/Detailed-Mechanics)
