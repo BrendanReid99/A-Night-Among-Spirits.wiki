@@ -34,4 +34,20 @@ Narrative synopsis - link to [Narrative](https://github.com/BrendanReid99/The-Fa
 
 # Dramatic Elements
 
+## Premise
+
+## Play
+
+## Challenge
+
+## Story
+
+## Dramatic Arc
+
 # System Dynamics
+
+## Movement
+
+## Scoring
+
+## Artificial Intelligence
