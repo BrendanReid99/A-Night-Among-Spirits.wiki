@@ -2,23 +2,35 @@
 
 ## Objectives
 
+Solve + Escape?
+
 ## Resources
 
-## Decision-Making
+Sanity (and so maybe pills to increase sanity)? Health? Time?
 
 ## Information
 
+State of resources?
+
 ## Players
+
+Single player vs Environment
 
 ## Player Interaction
 
+Irrelevant - single player
+
 ## Rules
 
-## Game State
+TBD
 
 ## Sequencing
 
+Order in which player does actions etc
+
 ## Theme
+
+Narrative synopsis - link to [Narrative](https://github.com/BrendanReid99/The-Farm/wiki/Narrative-&-Chapters)
 
 # Dramatic Elements
 
