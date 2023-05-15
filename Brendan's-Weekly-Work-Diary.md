@@ -1,4 +1,5 @@
 # Week 1 (08/05/2023 -> 12/05/2023)
+-----------------------------------
 
 Had a good first week! We had our first meeting on the 8th and spoke about the tasks each of us have to do. I volunteered with creating the script / narrative for the opening acts of the video game.
 
