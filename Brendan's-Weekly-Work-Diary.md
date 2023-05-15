@@ -11,7 +11,8 @@ Just a note here: as it was our first week of project start - sorting out the gi
 
 
 # Week 2 (15/05/2023 -> 19/05/2023)
-
+-----------------------------------
 
 
 # Week 3 (22/05/2023 -> 26/05/2023)
+-----------------------------------
