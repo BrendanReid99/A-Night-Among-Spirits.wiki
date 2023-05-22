@@ -5,6 +5,15 @@ This week involved creating the game Wiki (creating each page and content on pag
 
 # Week 2 (15/05/2023 -> 19/05/2023)
 
+This week I was assigned to sketch up some potential house designs, start the search for some audio + graphic assets to use later on, and come up with some level design 'objectives' for the player.
+
+After a quick couple of sketches I settled on the traditional wooden farmhouse design (basically just a big rectangle with a roof), as it worked best with the asset pack we're using. I started to create the outside facade of the house in Unity just as a quick visual, but didn't start on internal blueprints yet - as we need to make a decision on what rooms we want contained within the house. 
+
+I found a couple of audio packs, mainly for footsteps but also some vehicle noises (for opening scene) and potential music for the main start menu. In addition to this, I also found some car models that could also be used that fit within the resolution and style of the main house's asset pack.
+
+As for objective design - the 'supernatural entity' could be trying to manipulate the player into freeing them (or just openly saying 'free me and I'll let you live - either way we're still undecided if this whole experience is going to be revealed just as a bad trip). If we go this direction then objectives such as finding tomes and deciphering symbols etc could be used. If we go in the direction of the supernatural entity just wanting to play with the player and torture them for its own amusement, then there could be hide-and-seek style games with the entity's minions. Both directions allow us to also present the player with the option of trying to escape instead, rather than play along. This would have its own set of 'hidden' objectives (none of the objectives will be explicitly given, but instead alluded to through voice/subtitle cues and notes). 
+
+I didn't find much time to look into controllers this week, so that will be a priority in the upcoming week as we want to begin some playtesting with that as soon as possible.
 
 
 # Week 3 (22/05/2023 -> 26/05/2023)
