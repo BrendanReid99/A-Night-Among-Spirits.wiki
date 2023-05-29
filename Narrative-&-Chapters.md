@@ -59,3 +59,85 @@
 
 
 # Chapter 1
+
+			ACT 2 - Chapter 1
+			  [AWAKENING]
+			  
+		*PLAYER IS JOLTED AWAKE*
+		
+		*LOOKS AT THE TIME, 3:04AM*
+		
+	Player can freely walk around the room right now, there is a constant noise coming from downstairs
+	
+	Objective: Exit the room, investigate the noise.
+	
+		*Farm becomes accessible completely (inside)*
+		
+		*Things in the farm house have changed, some pictures are on the floor, and it is extremely cold.*
+		
+		*Player notices the front door is wide open, and some of the windows are rattling open and shut*
+		
+	Player needs to walk down to the close the door and the windows in the dining area (source of noise)
+	
+		*Player is now feeling anxious, there is no one here*
+		
+	Player decides it might be best to just leave, as the farm begins to become increasingly eerie.
+	
+	Objective: collect your items from your room
+	
+		*As the player walks upstairs, footsteps run behind him, the door is open yet again upon check*
+	
+	Objective: hurry.
+	
+		*Player enters the room again, there is fade animation here*
+		
+	-Everytime the player enters their room, the farm alters somehow. Room numbers change, certain areas become blocked (unnaccessible) and items are added such as demonic paintings on the walls, etc...-
+	
+	The player makes his way out the car, this time moving fast (sprint)
+	
+		*Notices the car won't start*
+		
+	Player turns around to see a face appearing down to him from one of the windows.
+	
+		*SOUND: SUDDEN HIGH PITCHED, CLASSIC HORROR SOUND FOR INTENSITY*
+		
+	The player turns back to the farm this time to find a note directed to him.
+	
+	The note reads:
+	
+	----------------------------------------
+	|  At last, you have awakened me.		|
+	| 										|					
+	|  Years go by and no one has came until|
+	|  you now. Thank you.					|
+	|										|
+	| 										|
+	|										|
+	|  Your room is free of charge.			|
+	|										|
+	|	However, I like to play games.		|
+	|										|
+	|	May we play one? If you win...		|
+	|										|
+	|	You can leave freely.				|
+	|										|
+	|										|
+	|										|
+	|						If not, well.	|
+	|										|
+	|		You will join me here.			|
+	|										|
+	|			Good luck.					|
+	-----------------------------------------
+	
+		*A door opens which has been locked the entire time*
+	
+	Objective: investigate the room
+	
+	The player will now notice a list of instructions, with tasks to be complete
+	
+	
+	TASK LIST: *INCLUDES OUR MISSIONS FOR THE PLAYER - WILL RELATE TO AREAS OUTSIDE, INSIDE, AND BASEMENT / LOFT AREAS*
+	
+	The main goal of the tasks will be to allow the player to try and escape the farm without dying - of course, this will be made entirely possible
+	however, it is important here that the player can also fail, and then be taken to the other world (GAME WIN / FAIL STATE)
