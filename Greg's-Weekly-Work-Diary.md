@@ -17,3 +17,12 @@ I didn't find much time to look into controllers this week, so that will be a pr
 
 
 # Week 3 (22/05/2023 -> 26/05/2023)
+
+*STILL NEED TO ENTER*
+
+
+# Week 4 (29/05/2023 -> 02/06/2023)
+
+Continued level-building - populated some rooms in the house and extended downstairs area to include kitchen/dining room. Started on outside area with terrain, path, trees and lake.
+
+**mechanic from meeting** - can use 'the other side' to influence how the rooms change
