@@ -26,4 +26,4 @@ I didn't find much time to look into controllers this week, so that will be a pr
 Continued level-building - populated some rooms in the house and extended downstairs area to include kitchen/dining room. Started on outside area with terrain, path, trees and lake.
 
 **mechanic from meeting** - can use 'the other side' to influence how the rooms change.
-Suggested games from meeting - anchorhead + https://emshort.blog/2019/07/14/a-top-20-list-of-if/ + https://ifdb.org/viewgame?id=032krqe6bjn5au78 + https://ifdb.org/viewgame?id=2xyccw3pe0uovfad
+Suggested games from meeting - anchorhead + https://emshort.blog/2019/07/14/a-top-20-list-of-if/ + https://ifdb.org/viewgame?id=032krqe6bjn5au78 + https://ifdb.org/viewgame?id=2xyccw3pe0uovfad + https://www.ifwiki.org/Circus
