@@ -12,7 +12,15 @@ Just a note here: as it was our first week of project start - sorting out the gi
 
 # Week 2 (15/05/2023 -> 19/05/2023)
 -----------------------------------
+Not the best week of progress to be completely honest. However, I did spend a good chunk of time researching horror game fps controllers. I think personally games like outlast would work well with the type of the controller we want to use. 
 
+Started working on the interior modelling downstairs and had a good meeting with Greg as well to discuss where the story is going to progress.
 
 # Week 3 (22/05/2023 -> 26/05/2023)
+-----------------------------------
+Better week this time. We met up in person at university in the games studio to start to brainstorm ideas - we created a new mechanic within our game 'the otherside' which could be a unique selling point and fun mechanic for the game - will make things different.
+
+We are tempted to continue using my story created and worked out objectives and how to make the player engage more with the game and the rules we set out before just wondering endlessly around and getting bored with no clear direction to go.
+
+# Week 4 (26/05/2023 -> 04/05/2023)
 -----------------------------------
