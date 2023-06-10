@@ -27,3 +27,7 @@ Continued level-building - populated some rooms in the house and extended downst
 
 **mechanic from meeting** - can use 'the other side' to influence how the rooms change.
 Suggested games from meeting - anchorhead + https://emshort.blog/2019/07/14/a-top-20-list-of-if/ + https://ifdb.org/viewgame?id=032krqe6bjn5au78 + https://ifdb.org/viewgame?id=2xyccw3pe0uovfad + https://www.ifwiki.org/Circus + https://ifdb.org/viewgame?id=q1gts4stibzdzy69
+
+# Week 5 (05/06/2023 -> 09/06/2023)
+
+Absent week - been dealing with dental abscess which will hopefully be resolved at the start of week 6. Managed to re-do the outside area work after a merge error and fix the roof on the kitchen/dining area.
