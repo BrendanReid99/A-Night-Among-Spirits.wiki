@@ -31,5 +31,9 @@ We are tempted to continue using my story created and worked out objectives and 
 # Week 6 (12/06/2023 -> 16/06/2023)
 -----------------------------------
 
+Created a new level to the world - basement. Also finished detailing the kitchen and dining areas as well as fixing up some scale issues with the terrain (water). This was causing some collider issues and also bad for computatation.
+
+Weekly meeting with supervisor went well. Was good to meet in person for the first time and gave us some ideas to go forward - mainly focusing on the scope of the game and not too take things too far.
+
 # Week 7 (19/06/2023 -> 23/06/2023)
 -----------------------------------
