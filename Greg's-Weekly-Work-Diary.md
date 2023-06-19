@@ -35,3 +35,10 @@ Absent week - been dealing with dental abscess which will hopefully be resolved 
 # Week 6 (12/06/2023 -> 16/06/2023)
 
 Plans for week: FINISH MODELLING.
+
+This week I finished putting in the furnishings and some small details in the upstairs areas of the house (including electrical sockets etc). This also included putting in a small office-like area at the back of the attic, as if somebody has been carrying out research back there. This spot would be good for one of the 'trapped souls' NPCs.
+
+Additionally I did some more detailing of the outside area - put in the water for the lake as well as trees, bushes and rocks. Still trying to find a good grass model for the fine detail and awaiting some design decisions for outdoor area use before it can be called 'finished'. 
+
+I also had a look at how complex making a cinematic in Unity would be - I created a separate unity project as a quick test and used Unity's Cinemachine cameras to create a brief cinematic of a car driving along a road with the camera doing that sort of 'trolley' action where it starts in front and looks at the car as it moves past it. This was pretty easy to do so opening cinematics etc should be simple enough.
+
