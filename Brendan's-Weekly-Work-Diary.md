@@ -22,17 +22,14 @@ Better week this time. We met up in person at university in the games studio to 
 
 We are tempted to continue using my story created and worked out objectives and how to make the player engage more with the game and the rules we set out before just wondering endlessly around and getting bored with no clear direction to go.
 
-# Week 4 (26/05/2023 -> 04/05/2023)
+# Week 4 (29/05/2023 -> 02/05/2023)
 -----------------------------------
 
-# Week 5 (29/05/2023 -> 02/05/2023)
+# Week 5 (05/06/2023 -> 09/06/2023)
 -----------------------------------
 
-# Week 6 (05/06/2023 -> 09/06/2023)
+# Week 6 (12/06/2023 -> 16/06/2023)
 -----------------------------------
 
-# Week 7 (12/06/2023 -> 16/06/2023)
------------------------------------
-
-# Week 8 (19/06/2023 -> 23/06/2023)
+# Week 7 (19/06/2023 -> 23/06/2023)
 -----------------------------------
