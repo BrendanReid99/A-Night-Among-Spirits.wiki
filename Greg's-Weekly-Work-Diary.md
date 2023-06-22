@@ -42,3 +42,6 @@ Additionally I did some more detailing of the outside area - put in the water fo
 
 I also had a look at how complex making a cinematic in Unity would be - I created a separate unity project as a quick test and used Unity's Cinemachine cameras to create a brief cinematic of a car driving along a road with the camera doing that sort of 'trolley' action where it starts in front and looks at the car as it moves past it. This was pretty easy to do so opening cinematics etc should be simple enough.
 
+# Week 7 (19/06/2023 -> 23/06/2023)
+
+Implemented an interaction system using an interface class so that gameobjects can all have their own scripts with an Interact() function that can be called using the interaction system (currently pressing E on the item/object triggers the interact function - will have to do some balancing with the distance and implement either a small crosshair or an outline on objects that appears when you look at them.
