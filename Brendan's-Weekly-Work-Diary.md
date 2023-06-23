@@ -24,9 +24,17 @@ We are tempted to continue using my story created and worked out objectives and 
 
 # Week 4 (29/05/2023 -> 02/05/2023)
 -----------------------------------
+I worked on new rooms for the ground floor - adding a dining area and lounge area. This was my main goal for the week as well as researching horror games to see what mechanics they use to create immersion.
+
+Will look to redesign certain map areas next week - have discussed the idea of a lake.
 
 # Week 5 (05/06/2023 -> 09/06/2023)
 -----------------------------------
+Have been under the weather so only managed to get to work on the project within the last few days of the week. We have now implemented the lake area and I spent most of my time configuring the render settings for the project to create a darker scene.
+
+I enabled fog to render as well - this looks great and was an idea I originally used in the prototypes during semester 2.
+
+-> I was able to find a fantastic skybox pack on unity asset store too, have now added into the game and worked on lighting in areas (kitchen, dining area)
 
 # Week 6 (12/06/2023 -> 16/06/2023)
 -----------------------------------
@@ -36,4 +44,20 @@ Created a new level to the world - basement. Also finished detailing the kitchen
 Weekly meeting with supervisor went well. Was good to meet in person for the first time and gave us some ideas to go forward - mainly focusing on the scope of the game and not too take things too far.
 
 # Week 7 (19/06/2023 -> 23/06/2023)
+-----------------------------------
+Really enjoyed the work I got upto this week on the project. I wanted to ensure that the design / look and feel of specific areas was immersive and relatable for the player. The following list is what I worked on:
+
+-> Kitchen redesign
+-> Laundry room added
+-> Resectioned areas on the ground floor so that the room feels less open
+-> Worked on boundaries that are causing the player to get stuck (now fixed)
+-> Done research on game controllers that will work better for our game.
+
+Our weekly meetings are going well. Myself and greg begin to explore new ideas and come up with concepts which we then use to better the level design for the player.
+
+We are beginning to implement our first playable objective(s) this week too. Having now implemented a new interaction mechanic, we're starting to see how the world plays and how we improve upon this to make the game world more enjoyable.
+
+NOTE TO SELF: Begin working on sound design.
+
+# Week 7 (26/06/2023 -> 30/06/2023)
 -----------------------------------
