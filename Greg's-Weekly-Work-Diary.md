@@ -45,3 +45,5 @@ I also had a look at how complex making a cinematic in Unity would be - I create
 # Week 7 (19/06/2023 -> 23/06/2023)
 
 Implemented an interaction system using an interface class so that gameobjects can all have their own scripts with an Interact() function that can be called using the interaction system (currently pressing E on the item/object triggers the interact function - will have to do some balancing with the distance and implement either a small crosshair or an outline on objects that appears when you look at them.
+
+Added a small white crosshair as a temporary thing until we get a permanent one worked out. Implemented the picking up of the bedroom key (and popup text saying "You pick up a bedroom key" and then fades away). This key then lets you open the door of the first bedroom which is locked until this point. Implemented a "this door is locked" text that pops up if you try to open the door before you have the key.
