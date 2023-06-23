@@ -59,5 +59,5 @@ We are beginning to implement our first playable objective(s) this week too. Hav
 
 NOTE TO SELF: Begin working on sound design.
 
-# Week 7 (26/06/2023 -> 30/06/2023)
+# Week 8 (26/06/2023 -> 30/06/2023)
 -----------------------------------
