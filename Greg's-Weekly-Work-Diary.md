@@ -50,4 +50,4 @@ Added a small white crosshair as a temporary thing until we get a permanent one 
 
 Added state machine into the game for determining objectives + the state of the game. This was done just using Unity's in-built state-machine animator. Created objectives for finding bedroom, finding a key for the room, and exploring house/going to bed. Didn't quite find time to complete the section of play up until the breaker.
 
-Text for the objectives currently in the game was also added.
+Text for the objectives currently in the game was also added. Additionally, some questions for playtesting were created in preparation for upcoming playtesting of the first section of play.
