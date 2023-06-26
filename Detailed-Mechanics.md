@@ -8,4 +8,4 @@ This child has lost her teddy and won't talk to you unless you find it for her. 
 
 # NPC #2 Adult Male (name unknown)
 
-When trying to interact with this NPC they just complain about being too cold. The player must gather some logs from the attic and bring them down to the fireplace. Lighting the fire will warm the NPC up and calm them down. They then explain that everyone there had been in the same situation - the power had gone out and they'd gone to turn the breaker on and found themselves trapped in this other world.
+When trying to interact with this NPC they just complain about being too cold. The player must gather some logs from the attic and bring them down to the fireplace. Lighting the fire will warm the NPC up and calm them down. They then explain that everyone there had been in the same situation - the power had gone out and they'd gone to turn the breaker on and found themselves trapped in this other world. He also explains that there's something else on this side, something not human, and to hide whenever the front door is knocked on. 
