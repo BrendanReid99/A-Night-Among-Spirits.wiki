@@ -3,3 +3,7 @@
 
 
 # NPC #1 Child (name unknown)
+
+This child has lost her teddy and won't talk to you unless you find it for her. The player must search the house for the teddy, but the teddy doesn't want to be found. It will repeatedly teleport between multiple difficult-to-access points, and the player must set a trap for it to lock it in place. This will require them to go into the real world to get stuff to make the trap, go back into spirit world to get to the location to set the trap, and then retrieve the teddy from the real-world trap once it's trapped. The player can then take the teddy to the child, and the child will then speak to the player.
+
+
