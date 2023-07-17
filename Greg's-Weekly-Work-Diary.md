@@ -1,3 +1,5 @@
+This section contains all the work carried out by Greg.
+
 # Week 1 (08/05/2023 -> 12/05/2023)
 
 This week involved creating the game Wiki (creating each page and content on pages, along with a sidebar containing links in the appropriate order). 
@@ -51,3 +53,33 @@ Added a small white crosshair as a temporary thing until we get a permanent one 
 Added state machine into the game for determining objectives + the state of the game. This was done just using Unity's in-built state-machine animator. Created objectives for finding bedroom, finding a key for the room, and exploring house/going to bed. Didn't quite find time to complete the section of play up until the breaker.
 
 Text for the objectives currently in the game was also added. Additionally, some questions for playtesting were created in preparation for upcoming playtesting of the first section of play.
+
+# Week 8 (26/06/2023 -> 30/06/2023)
+
+This week involved adding more objective stages to the state machine in the lead up to the breaker section. Additionally, quite a bit of time was spent reorganising the file structures in order to make life easier to work with it. Most importantly this involved moving all the lights out into their own hierarchy so that they can be lined up with lightswitches as well as the breaker itself. Some small bugs were fixed this week, such as keytags not being removed until ~3 seconds after the keys were removed.
+
+Some more immersive things were added too, such as locking the player in place as the screen fades when they interact with the bed. This is so the player can't continue running around while 'falling asleep', such as they can in the original Fable game. The front door is also force-closed when the player interacts with the bed, as this is important for the immersion of later states (can't bang on a door if it's open).
+
+A temporary sparking animation was also placed on the car engine from a point in the state machine to indicate to the player that the car isn't working.
+
+
+# Week 9 (03/07/2023 -> 07/07/2023)
+
+Week 9 started with a quick bugfix on the rain audio added by Brendan (entering the house wasn't stopping it consistently). 
+Lightswitches were all added and fully set up, all functioning correctly with the appropriate lights. With all of this working correctly, I then implemented the 'lights' functionality of the breaker, making it so that turning the breaker off will turn off every light, and turning it back on will turn back on the lights that were on before the breaker was turned off. This was done just by using a 'foreach' loop running through the lights and checking a bool that's set by lightswitches. For some reason, the upstairs bathroom light refuses to obey these laws though and will turn on with the breaker regardless of its state beforehand. For the time being this room is being locked until time can be spent fixing it.
+
+From here I created a PPV (post-processing volume) for the 'spirit world / other side', which essentially turns the world black and white and increases the exposure. This was then hooked up to the breaker so that turning it on would also activate the PPV.
+
+The project was then built and sent off to a few friends for playtesting - although the states up to the breaker aren't fully complete there's still enough to do and explore that we should get some decent feedback.
+
+# Week 10 (10/07/2023 -> 14/07/2023)
+
+This week begun with allowing the breaker to also turn on environmental lighting, since some of the feedback received included players not being able to see well enough in the 'Spirit World', despite the increased exposure.
+
+I also started on creating the 'Teddy trap' mechanic we came up with in previous weeks. After initially having the teddy teleport around the house at set intervals, I then changed it to only teleport to the next point when the player gets too close to it.
+
+At this point I could then set the Teddy to a new layer and create a separate Culling Mask for the camera to be used when in the 'Spirit World'. This allows us to have items/objects/characters that are only visible in that layer.
+
+The last few days of the week were taken as holiday as family were visiting and there was very little peace and quiet in the house.
+
+# Week 11 (17/07/2023 -> 21/07/2023)
