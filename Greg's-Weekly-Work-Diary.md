@@ -83,3 +83,21 @@ At this point I could then set the Teddy to a new layer and create a separate Cu
 The last few days of the week were taken as holiday as family were visiting and there was very little peace and quiet in the house.
 
 # Week 11 (17/07/2023 -> 21/07/2023)
+
+This week I started off with some small tasks - setting up boundary colliders so that the player can't just walk off into the distance and teleporting the player back if they step too far, finishing off the states up to turning the breaker back on (and entering the spirit world). I then added functionality for the 'sleeping' state, where it turns the breaker off when the player goes to sleep. 
+
+Next I added a 'placeable trap' when the player has gathered the required ingredients for it (6 of the flypapers hanging around the house). Still to add a text prompt to hint the player towards this.
+
+Some file reorganisation was also done in an attempt to keep the project a bit more organised, though this can still be improved vastly.
+
+# Week 12 (24/07/2023 -> 28/07/2023)
+
+I got started early this week and fixed a number of bugs found in the weekly meeting that hadn't been picked up in previous playtesting - such as missing colliders, disappearing meshes, and certain objects clipping (as well as a few other things).
+
+I fixed an issue with the teddy mechanic where the teddy would get stuck in a certain spawn point as that area is inaccessible to players at the moment - this has been solved by moving the waypoint but we will likely add keys to the other bedrooms.
+
+A light was added to the stairwell, as it was too dark to navigate comfortably even when the breaker is on - a problem that has only just become noticed as other previous playtesters had played the game in a dark room. 
+
+I then altered the crosshair so that it now lights up when hovering over an interactable object - this initially involved rewriting the interaction system until I decided to just move the crosshair into its own script and have its own raycasts, as performance shouldn't be an issue.
+
+I fixed an issue where, after sleeping in the bed, the breaker would work the wrong way round and enter the player into the spirit world when turning the breaker off rather than on.
