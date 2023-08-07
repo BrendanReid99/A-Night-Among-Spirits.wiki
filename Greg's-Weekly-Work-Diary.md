@@ -101,3 +101,17 @@ A light was added to the stairwell, as it was too dark to navigate comfortably e
 I then altered the crosshair so that it now lights up when hovering over an interactable object - this initially involved rewriting the interaction system until I decided to just move the crosshair into its own script and have its own raycasts, as performance shouldn't be an issue.
 
 I fixed an issue where, after sleeping in the bed, the breaker would work the wrong way round and enter the player into the spirit world when turning the breaker off rather than on.
+
+Finally, the new character controller was added - this is more comfortable to walk around with but seems to have broken a lot of stuff that'll need fixed this coming week.
+
+# Week 13 (31/07/2023 -> 04/08/2023)
+
+This week was both productive and disastrous - with mechanics still being added far later than intended. A large portion of the week was spent fixing everything that the new controller broke (mostly physics things, but also raycasting issues). These were fixed by midweek, where I added in a carryable lamp so that the player can navigate in the dark. The movement of the lamp when walking still requires some finetuning (seems to be getting affected by the headbob for some reason), but the lighting works well.
+
+Following from this, I begun to implement the first NPC (the child) so that the game has a playable quest in it. This went pretty well until it didn't. At some point during implementing the quest, the physics for rigidbodies seems to have completely broken and took me the entirety of Thursday evening and Friday morning to debug. Eventually I gave up and removed the rigidbody from the player and implemented my own form of gravity for the player, which seems to be working fine.
+
+During the debugging for the rigidbodies I accidentally reverted to a previous commit without stashing changes, undoing most of the NPC work - so the weekend was spent reimplementing the NPC and its quest. At this point the quest is fully playable, although there's still a bug where it skips over the first line of dialogue.
+
+Most of the work left now for me is quality of life stuff (e.g. being able to view the current objective via the tab button) and some polishing of little things.
+
+# Week 14 (07/08/2023 - 11/08/2023)
