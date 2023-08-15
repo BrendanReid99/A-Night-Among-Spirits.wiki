@@ -115,3 +115,21 @@ During the debugging for the rigidbodies I accidentally reverted to a previous c
 Most of the work left now for me is quality of life stuff (e.g. being able to view the current objective via the tab button) and some polishing of little things.
 
 # Week 14 (07/08/2023 - 11/08/2023)
+
+This was another busy week with a lot of overtime spent! 
+
+First I implemented the ability to hold Tab to show your current objective (this was slightly buggy at first but later in the week I fixed it to correctly show your current objective regardless of what order you do certain things in).
+
+Next I fixed some lighting issues that had been bugging me and were causing a break in immersion (hard lines where lights were overlapping). This was done by simply changing the lighting importance to ‘important’ - while this wouldn’t be particularly performant in a larger project, it works fine here.
+
+Based on some player feedback I also adjusted the player height and speed, as some testers were commenting that they felt like they were playing a child rather than an adult.
+
+A fixed end-point for the demo was also added by me once the quest is complete (a simple ‘to be continued’ scene). This does differ from our original plans but time hasn’t allowed us to go all the way to the point we wished.
+
+I implemented an extra lightning effect too, which complements the thunderstorm ambience. This is just on a randomly generated timer and at the moment does appear in the basement too, so I’ll need to add a fix to it so the player doesn’t have lightning appearing in the basement.
+
+I took over the responsibility of making the opening cinematic - given I didn’t have much time to do this I opted to just record multiple different clips and edit them together into an mp4 rather than creating dynamic cameras within a scene. I’m honestly not particularly happy with the way it turned out but it at least goes some way to showing how the player arrives where they are, and it was the best I could put together in such a short timeframe. I then implemented the cutscene loading mechanic where pressing ‘new game’ on the main menu shows the cutscene and loads the main game scene in the background. Once the cutscene is finished it loads the player into the game and the preloading ensures there’s no waiting.
+
+Based on other testing feedback, players were having issues knowing what to do once theyd interacted with the breaker and entered ‘the other side’, so I now have the NPC spawning in the basement hallway and it runs away (towards its room) when the player is close. These spawn points for it ensure the player is kind of led to the correct room while also allowing for them to explore instead if they wish.
+
+Finally I also added in a particle effect (just a simple sparkling thing) onto interactable objects, as there were comments that it wasn’t clear what could be interacted with or not. This issue had been attempted to be fixed using the crosshair colour-change but that hadn’t been clear enough.
