@@ -20,7 +20,7 @@ I didn't find much time to look into controllers this week, so that will be a pr
 
 # Week 3 (22/05/2023 -> 26/05/2023)
 
-*STILL NEED TO ENTER*
+This week was taken as a semi-holiday, with just some small things done in building the upstairs of the house and awaiting some design decisions to be made.
 
 
 # Week 4 (29/05/2023 -> 02/06/2023)
