@@ -133,3 +133,23 @@ I took over the responsibility of making the opening cinematic - given I didn’
 Based on other testing feedback, players were having issues knowing what to do once theyd interacted with the breaker and entered ‘the other side’, so I now have the NPC spawning in the basement hallway and it runs away (towards its room) when the player is close. These spawn points for it ensure the player is kind of led to the correct room while also allowing for them to explore instead if they wish.
 
 Finally I also added in a particle effect (just a simple sparkling thing) onto interactable objects, as there were comments that it wasn’t clear what could be interacted with or not. This issue had been attempted to be fixed using the crosshair colour-change but that hadn’t been clear enough.
+
+# Week 15 (14/08/2023 - 18/08/2023)
+
+This was the final week and required mostly just tidying up some polish on things, a few bugfixes found in the most recent playtesting and implementing an extra little detail.
+
+Firstly I fixed some small bugs like more object clipping and certain states skipping. One of these was due to the spawn point of the player character which would set a trigger for later on in the state machine. For some reason the state machine was remembering this trigger so would automatically go to the next state once it reached that point. 
+
+Additionally, the starting quest text from the NPC was also being skipped - this was due to an error in the code (using ifs instead of else ifs) and was again a fairly simple fix once the cause was identified.
+
+I spent some time reorganising the file structure within the project too, as some things were becoming difficult to find. Some comments in the code were also rewritten to be more useful rather than messy.
+
+Later in the week I fully implemented the footstep sounds so that different sounds are played dependent on the surface the player is walking on (wood or dirt). This small bit of polish greatly improved the overall feel of the game and was very much needed at this point. I also added in some lightswitch sounds, although unfortunately the assets being used for the lightswitches wouldn't allow for an animation.
+
+Some bugfixing was also required for the menus as some buttons weren't functional.
+
+I finally added some more atmosphere to the spirit world too, increasing the fog whilst in that world and changing the skybox to be more surreal - making it more obvious that the player is in a different 'phase'.
+
+For some fun I decided to also implement a little extra interaction with the chess board - just a small short game (the shortest game possible actually - the fool's mate) where the player can just interact with the board and the game will play out. It doesn't particularly add anything to the gameplay, but small features like this add to the overall polish of the demo.
+
+My final act was to create the trailer for the game - something that took surprisingly long, but got done in the end.
