@@ -62,11 +62,35 @@ NOTE TO SELF: Begin working on sound design.
 # Week 8 (26/06/2023 -> 30/06/2023)
 -----------------------------------
 
+After last week's meeting and taking note to begin the sound design, I'm excited to finally get started. The game's at a good stage now and we're on track with our weekly trello targets.
+
+This week I started adding in some basic sound design to the game - mostly experimental things to see what possibilites are available to us. I use the asset store to find free models that could suit the vibe of the game, this week I found a little radio model which looked like it could fit the time period we were aiming for - so I sourced a free broken signal sound effect online and then used Ableton live 11 to modify the sound using compression, reverb and other audio techniques I am familiar with -> it sounds great!
+
+Other than this, Greg has been working on the state machine and getting on with the objectives for the player - so I took the time to add to areas which were lacking some detail and had open spaces (the back of the lodge).
+
+Will continue to work on the sound for now as this is what we agreed would work best for the following week, I want realism in the game and well sourced sound / sound design in my opinion really helps this.
+
 # Week 9 (03/07/2023 -> 07/07/2023)
 -----------------------------------
 
+After the meeting on monday with Adam and Greg seperately, we made our updates to trello board and I am working on adding in a weather system to the game - will get started on this by tuesday.
+
+-> Finished working on the weather system this week, just using a particle system for this as I am used to working with the system now after some of our prototypes made use of these. It worked really well, I found some basic tutorials online that showed me how to add dispersing water droplets so that it creates a 'puddle' effect when colliding with the ground - really cool.
+
+In order to make the system feel better, I took the time to use some field recorded rain and thunder sounds that I found on an open source channel via YouTube - after messing around with looping in Ableton and adding some saturation, it really brought the whole thing together and I am feeling proud of myself this week as I've really been enjoying the realism design that we're going for in the game - I think the player will appreciate the effort made to try and made things as close to what we would expect in a real world setting.
+
+Little side note this week too: I added some triggers in game that just dampen the sound of the weather when the player is entering / exiting the lodge - it makes a lot of difference.
+
+Good week of work!
+
 # Week 10 (10/07/2023 -> 14/07/2023)
 -----------------------------------
+
+For this week my task was to begin the UI design for the game. I want to create a dynamic main menu for the game, for this I took inspirtation from games such as 'The Last of Us'. 
+
+Really cool method making this menu - I created a seperated scene and just prefab'd up the basement I created a few weeks back, I had to learn a little more about setting up cameras etc which was great as I feel more comfortable working with multiple cameras now. In order to make the menu, i added a lick flickering script to the main light about the door in the menu and then added an animation to the door so that it open and closes (looks awesome). For fun, I wanted to find 'horror' style fonts for the title etc, so I used an open source font via itch.io and imported it into the game - i think it's going to become the font style I use for everything now in game as it will be good to keep things relative.
+
+Little fun I had this week working with scripts -> We decided the main mission we are allowing the player to do at the moment resolves around a teddy bear and having to catch it for a 'spirit' kid, so I made a script that makes the teddy appear and disappear at random intervals on the main menu and when it appears I ping an audio clip to play that says "I see you...", just some fun but creepy and I'm sure the player will find a smile or two hearing it for the first time.
 
 # Week 11 (17/07/2023 -> 21/07/2023)
 -----------------------------------
