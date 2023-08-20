@@ -95,6 +95,20 @@ Little fun I had this week working with scripts -> We decided the main mission w
 # Week 11 (17/07/2023 -> 21/07/2023)
 -----------------------------------
 
+Had a bad bug this week, Greg took the reins for most of the week (appreciative of this).
+
+I did however make sure the rest of the menu was functional and began to theorise what settings we can give the player to add some accessibility options to the game, so far we've discussed basic things such as brightness and audio settings etc...
+
+I spent a fair amount of time playtesting however, and made some of the following notes about the playthrough I had and passed these onto Greg:
+
+Objective wording is very confusing, if you aren't comfortable with the platform it seems like the wording and lack of guidance given to the player is worrying - needs fixed.
+
+States seem a big janky, triggers need to be updated so that events occur faster.
+
+Lighting! Fix lighting (it's too bright and misplaced around the game world)
+
+Add interactable objects for the player to have fun and explore more with.
+
 # Week 12 (31/08/2023 -> 04/07/2023)
 -----------------------------------
 ON HOLIDAY UNTIL 8TH OF AUGUST.
@@ -103,11 +117,23 @@ ON HOLIDAY UNTIL 8TH OF AUGUST.
 -----------------------------------
 Was on holiday until the 8th of August. Got back to Scotland the evening of so took the next day off to sort some general chores out.
 
+I started working on the in game menus this week and also began working on the opening cutscene. I am not familar with using cinemachine or timeline editor in Unity (think this is going to be a big learning curve) - currently discussing with Greg what we could do about it to make it be completable within the week.
+
+I was tasked to find better UI fonts for the objectives and also after spending time out of the country have now played the game with the recent updates and made some important notes regarding the lack of guidance not being fixed yet - we're going to add in a 'tab' key which allows the player to view their current objective at any given time to help this issue.
+
+I was also annoyed about the transition the player gets after finding the circuit breaker and turning it on. The unique game mechanic of this project and also major design technique is to bring the player to the 'otherside' i.e., spirit form where they are able to interact with the spirits trapped throughout the lodge and be able to then complete 'tasks/missions' and so on, so I've arranged a call next week to try and fix this issue.
+
+Side note: I am going to give some narrative pointers in order to make the conversations happening in game and also wording of objectives much more clear to the player.
+
+A lot to work on with the deadline approaching.
+
 # Week 14 (14/08/2023 -> 18/08/2023)
 -----------------------------------
+
 
 # Week 15 (26/08/2023 -> 30/08/2023)
 -----------------------------------
 
 # Week 16 (21/08/2023 -> 05/08/2023)
 -----------------------------------
+DEADLINE WEEK - PROJECT HAND-IN (21st Aug, 23)
