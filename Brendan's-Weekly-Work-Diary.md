@@ -157,4 +157,4 @@ Note: Big thanks to my project partner Greg throughout this entire summer. He's 
 I also want to thank the teaching staff, specifically Stefano for guiding me to join the master's course and being a lovely educator to deal with. I want to thank Tom and Theo as well for teaching us in semester one and giving us new knowledge surrouding game design and mechanics - big help for this project!
 
 Cheers,
-Bredan.
+Brendan.
