@@ -130,10 +130,31 @@ A lot to work on with the deadline approaching.
 # Week 14 (14/08/2023 -> 18/08/2023)
 -----------------------------------
 
+Continued working on the UI this week - main tasks include creating a pause menu in game which will allow the player to access the exit game function, as well as view the active in game controls at any point. Wanted to keep this simple enough and not over complicate it too much so I decided to create another canvas using TMPro and panels, this worked really well, however, I noticed the player would need a seperate button in order to travesrse through the menus, so I created a back button and added this in too.
 
-# Week 15 (26/08/2023 -> 30/08/2023)
------------------------------------
+I wanted the player to be able to access the menu using the escape key, as our game design is centred around minimal UI features whilst in game - something like a button in the bottom right would not suit the vibe of the game at all. 
 
-# Week 16 (21/08/2023 -> 05/08/2023)
+After doing this, I realised the player didn't have the option from the main menu to view the game controls - this would cause a lot of confusion and create issues whilst in game as there isn't anything to tell the player to press 'e' key to interact (however, our crosshair does light up if an object is interactable) - I added the controls option to the main menu given this reason.
+
+This week is mainly just polishing as was last, we're getting on really well with the development and keeping up to date with our deadlines. I'm glad we used agile development throughout this project as anything else wouldn't have suited our development styles.
+
+Other things I added into the game this week are the following:
+
+ - Character breathing sound fx
+ - bug fixing audio distances with certain sounds throughout the game (the radio and clocks didn't reach the player after we created a new character controller)
+ - general bug fixing with lights (kitchen light appears through the wall) however, after speaking with Adam (supervisor) he said he didn't mind this and with an old style house, he would expect some lights to creak through anyway.
+
+The game is now done! Woo. 
+
+Sadly we missed our demo showcase as Greg had an interview for a full-time job and the game didn't merge with my macbook. I tried getting along to the showcase but after a morning and afternoon spent trying to build on mac it didn't work and I felt a bit deflated about this - I was keen to see my classmates projects.
+
+# Week 15 (21/08/2023 -> 05/08/2023)
 -----------------------------------
 DEADLINE WEEK - PROJECT HAND-IN (21st Aug, 23)
+
+Note: Big thanks to my project partner Greg throughout this entire summer. He's been an absolute gentleman to work with and I hope we can continue to develop games in the future together - big love. 
+
+I also want to thank the teaching staff, specifically Stefano for guiding me to join the master's course and being a lovely educator to deal with. I want to thank Tom and Theo as well for teaching us in semester one and giving us new knowledge surrouding game design and mechanics - big help for this project!
+
+Cheers,
+Bredan.
